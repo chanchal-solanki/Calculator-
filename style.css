@@ -1,0 +1,93 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(to right, #1a7bb8, #2299dd ,#4db8ff); 
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    max-width: 250px;
+    min-height: 55vh; 
+    background-color: white;
+    border-radius: 20px;
+}
+/* .box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 500px;
+    background-color: burlywood;
+
+} */
+
+input{
+    width: 100%;
+    padding:13px 8px;
+    border:17px solid white ;
+    background-color: whitesmoke;
+    border-radius: 25px;
+    outline: none;
+    text-align: right;
+    font-size: 22px;
+    font-weight: 500;
+    color: #222222;
+} 
+
+
+button {
+   padding: 12px;
+   font-size: 19px;
+   border: none;
+   border-radius: 8px;
+   width: 40px;
+   font-weight: 500;
+   outline: none;
+}
+
+
+.Set{
+    display: flex;
+    justify-content: space-between;
+    gap : 20px;
+    padding: 5px;
+}
+
+.button-box1{
+   background-color: #ffcc4d;
+}
+
+.button-box2{
+    background-color: #cceeff ;
+}
+
+               
+.clear-btn{
+    background-color: orangered;
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.Set1{
+    padding: 8px;
+}
+
+.equal-btn{
+    background-color: #00e6e6;
+    color: white;
+    width: 110px;
+}
+
+
